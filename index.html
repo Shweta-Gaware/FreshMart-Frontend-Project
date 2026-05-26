@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="index.css">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+AR+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid"> 
+        <a href="#" class="navbar-brand">FreshMart</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+       <div class="collapse navbar-collapse"  id="menu">
+            <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+             <li class="nav-item"><a href="shop.html" class="nav-link active">Shop</a></li>
+              <li class="nav-item"><a href="cart.html" class="nav-link cart-icon"><i class="fa-solid fa-basket-shopping"></i><span id="cart-count">0</span></a></li>
+               <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- <button class="btn btn-outline-light ms-3" onclick="toggleTheme()"></button> -->
+       </div>
+    </div>
+</nav>
+
+<div class="homeSection container-fluid">
+<div class="homeHeading">
+    <h1 class="heading p-5" >Fresh Groceries Delivered To Your Doorstep</h1>
+    <p class="subHeading ps-5 ">Discover fresh organic products and daily essentials at affordable prices.</p>
+    <a href="shop.html" class="btn btn-warning  px-4 py-2">Shop Now<i class="fa-solid fa-arrow-right  ms-2"></i></a>
+</div>
+    
+    <img src="/Project/FreshMart/images/pngwing.com.png" alt="img" class="img-fluid">
+
+</div>
+
+<div class="categorieSection ">
+    <h1>Explore Categories</h1>
+
+   <div class="categories">
+     <div class="card">
+        <img src="images/fruitCat.jpg" alt="">
+        <div class="card-body">
+            <h4 class="card-title">Fruits</h4>
+             <a href="#" class="btn category-btn btn-success ">Explore More</a>
+        </div>
+
+    </div>
+
+     <div class="card">
+        <img src="images/vegeCat.jpg" alt="">
+        <div class="card-body">
+            <h4 class="card-title">Vegetables</h4>
+             <a href="#" class="btn category-btn btn-success ">Explore More</a>
+        </div>
+
+    </div>
+
+     <div class="card">
+        <img src="images/haberdoedas-ii-AX4fu6lVZJg-unsplash.jpg" alt="">
+        <div class="card-body">
+            <h4 class="card-title">Dairy</h4>
+             <a href="#" class="btn category-btn btn-success ">Explore More</a>
+        </div>
+
+    </div>
+
+     <div class="card">
+        <img src="images/georgii-eletskikh-CLYKw1K8W54-unsplash.jpg" alt="">
+        <div class="card-body">
+            <h4 class="card-title">Snacks</h4>
+             <a href="#" class="btn category-btn btn-success ">Explore More</a>
+        </div>
+
+    </div>
+   </div>
+</div>
+
+<div class="featured-section container">
+
+    <h1 class="featured-heading">Featured Products</h1>
+    <p class="featured-subheading">
+        Fresh and organic products specially selected for you.
+    </p>
+
+    <div class="featured-products">
+
+        <div class="card product-card">
+            <img src="images/shelley-pauls-I58f47LRQYM-unsplash.jpg" class="card-img-top" alt="">
+
+            <div class="card-body">
+                <h5 class="card-title">Fresh Apple</h5>
+                <p class="price">₹120</p>
+
+                <a href="#" class="btn featuredBtn btn-success add-cart">
+                    Add To Cart
+                </a>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="images/Organic Milk.jpg" class="card-img-top" alt="">
+
+            <div class="card-body">
+                <h5 class="card-title">Organic Milk</h5>
+                <p class="price">₹60</p>
+
+                <a href="#" class="btn featuredBtn btn-success add-cart">
+                    Add To Cart
+                </a>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="images/chips.jpg" class="card-img-top" alt="">
+
+            <div class="card-body">
+                <h5 class="card-title">Potato Chips</h5>
+                <p class="price">₹40</p>
+
+                <a href="#" class="btn featuredBtn btn-success add-cart">
+                    Add To Cart
+                </a>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="images/tomato.jpg" class="card-img-top" alt="">
+
+            <div class="card-body">
+                <h5 class="card-title">Fresh Tomato</h5>
+                <p class="price">₹50</p>
+
+                <a href="#" class="btn featuredBtn btn-success add-cart">
+                    Add To Cart
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+<div class="offer-section">
+
+    <div class="offer-content">
+        <h1>Get 30% OFF on Fresh Fruits</h1>
+
+        <p>
+            Enjoy fresh and organic fruits at amazing prices.
+        </p>
+
+        <a href="shop.html" class="btn btn-warning px-4 py-2">
+            Shop Now
+        </a>
+    </div>
+
+</div>
+
+<div class="chooseUs-Section container-fluid"> 
+
+    <h1 class="choose-container">Why Choose Us</h1>
+    <div  class="choose-container mt-5">
+        <div class="chooseUs"> <i class="fa-solid fa-truck-fast"></i><h3>Fast Delivery</h3></div>
+         <div class="chooseUs" >  <i class="fa-solid fa-leaf"></i><h3>Fresh Products</h3></div>
+          <div class="chooseUs"> <i class="fa-solid fa-credit-card"></i><h3>Secure Payment</h3></div>
+           <div class="chooseUs"> <i class="fa-solid fa-star"></i><h3>Best Quality</h3></div>
+
+    </div>
+</div>
+
+<footer class="footer-section">
+    <div class="footer-container">
+
+        <div class="footer-class">
+            <h2 class="footer-logo">FreshMart</h2>
+
+            <p>
+                 Fresh groceries delivered to your doorstep with quality and care
+            </p>
+
+        </div>
+
+        <div class="footer-class">
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Cart</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-class">
+            <h3>Categories</h3>
+
+            <ul>
+                <li><a href="#">Fruits</a></li>
+                <li><a href="#">Vegetables</a></li>
+                <li><a href="#">Dairy</a></li>
+                <li><a href="#">Snacks</a></li>
+            </ul>
+        </div>
+
+         <div class="footer-class">
+            <h3>Contact</h3>
+             <p>Email: freshmart@gmail.com</p>
+            <p>Phone: +91 9876543210</p>
+
+            <div class="social-icons">
+
+                <i class="fa-brands fa-facebook-f"></i>
+
+                <i class="fa-brands fa-instagram"></i>
+
+                <i class="fa-brands fa-twitter"></i>
+
+                <i class="fa-brands fa-linkedin-in"></i>
+
+            </div>
+        </div>
+        </div>
+        
+
+            <hr>
+
+             <p class="copyright">
+        © 2026 FreshMart. All Rights Reserved.
+            </p>
+
+      
+</footer>
+    
+
+<script src="script.js"></script>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</html>
